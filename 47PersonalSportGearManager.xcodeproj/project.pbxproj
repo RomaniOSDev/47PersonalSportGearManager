@@ -3,29 +3,85 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 70;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		74D73D3A2F17940100611F50 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D0F2F17940100611F50 /* AppColors.swift */; };
+		74D73D3B2F17940100611F50 /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D112F17940100611F50 /* CheckLink.swift */; };
+		74D73D3C2F17940100611F50 /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D122F17940100611F50 /* InternetViewController.swift */; };
+		74D73D3D2F17940100611F50 /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D132F17940100611F50 /* LoaderViewController.swift */; };
+		74D73D3E2F17940100611F50 /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D152F17940100611F50 /* DataManager.swift */; };
+		74D73D3F2F17940100611F50 /* Gear.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D172F17940100611F50 /* Gear.swift */; };
+		74D73D402F17940100611F50 /* GearCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D182F17940100611F50 /* GearCategory.swift */; };
+		74D73D412F17940100611F50 /* PackingList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D192F17940100611F50 /* PackingList.swift */; };
+		74D73D422F17940100611F50 /* PackingTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D1A2F17940100611F50 /* PackingTemplate.swift */; };
+		74D73D432F17940100611F50 /* AddGearViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D1C2F17940100611F50 /* AddGearViewModel.swift */; };
+		74D73D442F17940100611F50 /* FinanceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D1D2F17940100611F50 /* FinanceViewModel.swift */; };
+		74D73D452F17940100611F50 /* GearCatalogViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D1E2F17940100611F50 /* GearCatalogViewModel.swift */; };
+		74D73D462F17940100611F50 /* GearDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D1F2F17940100611F50 /* GearDetailViewModel.swift */; };
+		74D73D472F17940100611F50 /* PackingListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D202F17940100611F50 /* PackingListViewModel.swift */; };
+		74D73D482F17940100611F50 /* PackingTemplateViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D212F17940100611F50 /* PackingTemplateViewModel.swift */; };
+		74D73D492F17940100611F50 /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D222F17940100611F50 /* StatisticsViewModel.swift */; };
+		74D73D4A2F17940100611F50 /* AddGearView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D242F17940100611F50 /* AddGearView.swift */; };
+		74D73D4B2F17940100611F50 /* FinanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D252F17940100611F50 /* FinanceView.swift */; };
+		74D73D4C2F17940100611F50 /* GearCatalogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D262F17940100611F50 /* GearCatalogView.swift */; };
+		74D73D4D2F17940100611F50 /* GearDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D272F17940100611F50 /* GearDetailView.swift */; };
+		74D73D4E2F17940100611F50 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D282F17940100611F50 /* MainTabView.swift */; };
+		74D73D4F2F17940100611F50 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D292F17940100611F50 /* OnboardingView.swift */; };
+		74D73D502F17940100611F50 /* PackingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D2A2F17940100611F50 /* PackingListView.swift */; };
+		74D73D512F17940100611F50 /* PackingTemplateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D2B2F17940100611F50 /* PackingTemplateView.swift */; };
+		74D73D522F17940100611F50 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D2C2F17940100611F50 /* SettingsView.swift */; };
+		74D73D532F17940100611F50 /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D2D2F17940100611F50 /* StatisticsView.swift */; };
+		74D73D542F17940100611F50 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D2F2F17940100611F50 /* AppDelegate.swift */; };
+		74D73D552F17940100611F50 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D312F17940100611F50 /* ContentView.swift */; };
+		74D73D562F17940100611F50 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D372F17940100611F50 /* SceneDelegate.swift */; };
+		74D73D572F17940100611F50 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D73D382F17940100611F50 /* ViewController.swift */; };
+		74D73D582F17940100611F50 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 74D73D302F17940100611F50 /* Assets.xcassets */; };
+		74D73D5A2F17940100611F50 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74D73D342F17940100611F50 /* LaunchScreen.storyboard */; };
+		74D73D5B2F17940100611F50 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74D73D362F17940100611F50 /* Main.storyboard */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		56EE46B52519325640A496B6 /* Pods-47PersonalSportGearManager.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-47PersonalSportGearManager.release.xcconfig"; path = "Target Support Files/Pods-47PersonalSportGearManager/Pods-47PersonalSportGearManager.release.xcconfig"; sourceTree = "<group>"; };
+		74D73D0F2F17940100611F50 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		74D73D112F17940100611F50 /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
+		74D73D122F17940100611F50 /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		74D73D132F17940100611F50 /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		74D73D152F17940100611F50 /* DataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
+		74D73D172F17940100611F50 /* Gear.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gear.swift; sourceTree = "<group>"; };
+		74D73D182F17940100611F50 /* GearCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GearCategory.swift; sourceTree = "<group>"; };
+		74D73D192F17940100611F50 /* PackingList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingList.swift; sourceTree = "<group>"; };
+		74D73D1A2F17940100611F50 /* PackingTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingTemplate.swift; sourceTree = "<group>"; };
+		74D73D1C2F17940100611F50 /* AddGearViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGearViewModel.swift; sourceTree = "<group>"; };
+		74D73D1D2F17940100611F50 /* FinanceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceViewModel.swift; sourceTree = "<group>"; };
+		74D73D1E2F17940100611F50 /* GearCatalogViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GearCatalogViewModel.swift; sourceTree = "<group>"; };
+		74D73D1F2F17940100611F50 /* GearDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GearDetailViewModel.swift; sourceTree = "<group>"; };
+		74D73D202F17940100611F50 /* PackingListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingListViewModel.swift; sourceTree = "<group>"; };
+		74D73D212F17940100611F50 /* PackingTemplateViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingTemplateViewModel.swift; sourceTree = "<group>"; };
+		74D73D222F17940100611F50 /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModel.swift; sourceTree = "<group>"; };
+		74D73D242F17940100611F50 /* AddGearView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddGearView.swift; sourceTree = "<group>"; };
+		74D73D252F17940100611F50 /* FinanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceView.swift; sourceTree = "<group>"; };
+		74D73D262F17940100611F50 /* GearCatalogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GearCatalogView.swift; sourceTree = "<group>"; };
+		74D73D272F17940100611F50 /* GearDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GearDetailView.swift; sourceTree = "<group>"; };
+		74D73D282F17940100611F50 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		74D73D292F17940100611F50 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		74D73D2A2F17940100611F50 /* PackingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingListView.swift; sourceTree = "<group>"; };
+		74D73D2B2F17940100611F50 /* PackingTemplateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackingTemplateView.swift; sourceTree = "<group>"; };
+		74D73D2C2F17940100611F50 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		74D73D2D2F17940100611F50 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		74D73D2F2F17940100611F50 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		74D73D302F17940100611F50 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		74D73D312F17940100611F50 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		74D73D322F17940100611F50 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		74D73D332F17940100611F50 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		74D73D352F17940100611F50 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		74D73D372F17940100611F50 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		74D73D382F17940100611F50 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		74EF46062F12DE8000432EFE /* 47PersonalSportGearManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 47PersonalSportGearManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7BDF97F2DF92081D18EE1EF0 /* Pods-47PersonalSportGearManager.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-47PersonalSportGearManager.debug.xcconfig"; path = "Target Support Files/Pods-47PersonalSportGearManager/Pods-47PersonalSportGearManager.debug.xcconfig"; sourceTree = "<group>"; };
 		CE14F4F9D3C67F2A1B7E40F4 /* Pods_47PersonalSportGearManager.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_47PersonalSportGearManager.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		74EF46402F12DEBB00432EFE /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 74EF46052F12DE8000432EFE /* 47PersonalSportGearManager */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		74EF46382F12DEBB00432EFE /* 47PersonalSportGearManager */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (74EF46402F12DEBB00432EFE /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = 47PersonalSportGearManager; sourceTree = "<group>"; };
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		74EF46032F12DE8000432EFE /* Frameworks */ = {
@@ -38,10 +94,99 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		74D73D102F17940100611F50 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				74D73D0F2F17940100611F50 /* AppColors.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		74D73D142F17940100611F50 /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				74D73D112F17940100611F50 /* CheckLink.swift */,
+				74D73D122F17940100611F50 /* InternetViewController.swift */,
+				74D73D132F17940100611F50 /* LoaderViewController.swift */,
+			);
+			path = LoadingView;
+			sourceTree = "<group>";
+		};
+		74D73D162F17940100611F50 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				74D73D152F17940100611F50 /* DataManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		74D73D1B2F17940100611F50 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				74D73D172F17940100611F50 /* Gear.swift */,
+				74D73D182F17940100611F50 /* GearCategory.swift */,
+				74D73D192F17940100611F50 /* PackingList.swift */,
+				74D73D1A2F17940100611F50 /* PackingTemplate.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		74D73D232F17940100611F50 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				74D73D1C2F17940100611F50 /* AddGearViewModel.swift */,
+				74D73D1D2F17940100611F50 /* FinanceViewModel.swift */,
+				74D73D1E2F17940100611F50 /* GearCatalogViewModel.swift */,
+				74D73D1F2F17940100611F50 /* GearDetailViewModel.swift */,
+				74D73D202F17940100611F50 /* PackingListViewModel.swift */,
+				74D73D212F17940100611F50 /* PackingTemplateViewModel.swift */,
+				74D73D222F17940100611F50 /* StatisticsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		74D73D2E2F17940100611F50 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				74D73D242F17940100611F50 /* AddGearView.swift */,
+				74D73D252F17940100611F50 /* FinanceView.swift */,
+				74D73D262F17940100611F50 /* GearCatalogView.swift */,
+				74D73D272F17940100611F50 /* GearDetailView.swift */,
+				74D73D282F17940100611F50 /* MainTabView.swift */,
+				74D73D292F17940100611F50 /* OnboardingView.swift */,
+				74D73D2A2F17940100611F50 /* PackingListView.swift */,
+				74D73D2B2F17940100611F50 /* PackingTemplateView.swift */,
+				74D73D2C2F17940100611F50 /* SettingsView.swift */,
+				74D73D2D2F17940100611F50 /* StatisticsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		74D73D392F17940100611F50 /* 47PersonalSportGearManager */ = {
+			isa = PBXGroup;
+			children = (
+				74D73D102F17940100611F50 /* DesignSystem */,
+				74D73D142F17940100611F50 /* LoadingView */,
+				74D73D162F17940100611F50 /* Managers */,
+				74D73D1B2F17940100611F50 /* Models */,
+				74D73D232F17940100611F50 /* ViewModels */,
+				74D73D2E2F17940100611F50 /* Views */,
+				74D73D2F2F17940100611F50 /* AppDelegate.swift */,
+				74D73D302F17940100611F50 /* Assets.xcassets */,
+				74D73D312F17940100611F50 /* ContentView.swift */,
+				74D73D322F17940100611F50 /* Info.plist */,
+				74D73D342F17940100611F50 /* LaunchScreen.storyboard */,
+				74D73D362F17940100611F50 /* Main.storyboard */,
+				74D73D372F17940100611F50 /* SceneDelegate.swift */,
+				74D73D382F17940100611F50 /* ViewController.swift */,
+			);
+			path = 47PersonalSportGearManager;
+			sourceTree = "<group>";
+		};
 		74EF45FD2F12DE8000432EFE = {
 			isa = PBXGroup;
 			children = (
-				74EF46382F12DEBB00432EFE /* 47PersonalSportGearManager */,
+				74D73D392F17940100611F50 /* 47PersonalSportGearManager */,
 				74EF46072F12DE8000432EFE /* Products */,
 				D677AA3FCB9413FB884922A7 /* Pods */,
 				F64544448DDF8371CA3ACF32 /* Frameworks */,
@@ -89,9 +234,6 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				74EF46382F12DEBB00432EFE /* 47PersonalSportGearManager */,
-			);
 			name = 47PersonalSportGearManager;
 			productName = 47PersonalSportGearManager;
 			productReference = 74EF46062F12DE8000432EFE /* 47PersonalSportGearManager.app */;
@@ -135,6 +277,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				74D73D582F17940100611F50 /* Assets.xcassets in Resources */,
+				74D73D5A2F17940100611F50 /* LaunchScreen.storyboard in Resources */,
+				74D73D5B2F17940100611F50 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -170,10 +315,59 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				74D73D3A2F17940100611F50 /* AppColors.swift in Sources */,
+				74D73D3B2F17940100611F50 /* CheckLink.swift in Sources */,
+				74D73D3C2F17940100611F50 /* InternetViewController.swift in Sources */,
+				74D73D3D2F17940100611F50 /* LoaderViewController.swift in Sources */,
+				74D73D3E2F17940100611F50 /* DataManager.swift in Sources */,
+				74D73D3F2F17940100611F50 /* Gear.swift in Sources */,
+				74D73D402F17940100611F50 /* GearCategory.swift in Sources */,
+				74D73D412F17940100611F50 /* PackingList.swift in Sources */,
+				74D73D422F17940100611F50 /* PackingTemplate.swift in Sources */,
+				74D73D432F17940100611F50 /* AddGearViewModel.swift in Sources */,
+				74D73D442F17940100611F50 /* FinanceViewModel.swift in Sources */,
+				74D73D452F17940100611F50 /* GearCatalogViewModel.swift in Sources */,
+				74D73D462F17940100611F50 /* GearDetailViewModel.swift in Sources */,
+				74D73D472F17940100611F50 /* PackingListViewModel.swift in Sources */,
+				74D73D482F17940100611F50 /* PackingTemplateViewModel.swift in Sources */,
+				74D73D492F17940100611F50 /* StatisticsViewModel.swift in Sources */,
+				74D73D4A2F17940100611F50 /* AddGearView.swift in Sources */,
+				74D73D4B2F17940100611F50 /* FinanceView.swift in Sources */,
+				74D73D4C2F17940100611F50 /* GearCatalogView.swift in Sources */,
+				74D73D4D2F17940100611F50 /* GearDetailView.swift in Sources */,
+				74D73D4E2F17940100611F50 /* MainTabView.swift in Sources */,
+				74D73D4F2F17940100611F50 /* OnboardingView.swift in Sources */,
+				74D73D502F17940100611F50 /* PackingListView.swift in Sources */,
+				74D73D512F17940100611F50 /* PackingTemplateView.swift in Sources */,
+				74D73D522F17940100611F50 /* SettingsView.swift in Sources */,
+				74D73D532F17940100611F50 /* StatisticsView.swift in Sources */,
+				74D73D542F17940100611F50 /* AppDelegate.swift in Sources */,
+				74D73D552F17940100611F50 /* ContentView.swift in Sources */,
+				74D73D562F17940100611F50 /* SceneDelegate.swift in Sources */,
+				74D73D572F17940100611F50 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		74D73D342F17940100611F50 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74D73D332F17940100611F50 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		74D73D362F17940100611F50 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				74D73D352F17940100611F50 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		74EF461A2F12DE8100432EFE /* Debug */ = {
@@ -186,6 +380,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 47PersonalSportGearManager/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "lSport Gear: Persona";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -197,7 +392,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-7PersonalSportGearManager";
+				PRODUCT_BUNDLE_IDENTIFIER = com.wil.sp0rt1g3rp9r;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -223,6 +418,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 47PersonalSportGearManager/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "lSport Gear: Persona";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -234,7 +430,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-7PersonalSportGearManager";
+				PRODUCT_BUNDLE_IDENTIFIER = com.wil.sp0rt1g3rp9r;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
